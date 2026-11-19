@@ -1,4 +1,4 @@
-1.This project demonstrates an End-to-End Retrieval-Augmented Generation pipeline using:
+1.This project demonstrates an End-to-End RAG (Retrieval-Augmented Generation) pipeline using:
 
 🧠 Groq's LLaMA3 for blazing-fast inference
 
