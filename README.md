@@ -9,12 +9,10 @@
 ⚡ Streamlit for a lightweight, interactive frontend
 
 2. Set up virtual environment
-   
         python -m venv env
         source env/bin/activate
 
 4. Install dependencies
-   
       pip install -r requirements.txt
 
 6. Add your API key
